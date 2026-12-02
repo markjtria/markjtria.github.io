@@ -1099,3 +1099,15 @@ a.act-row:focus-visible .act-row-action {
     align-items: flex-start;
   }
 }
+.act-row-main {
+  flex: 1;
+}
+
+.act-row-qr {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
