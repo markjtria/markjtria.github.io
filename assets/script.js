@@ -144,3 +144,7 @@
           console.error("EmailJS Execution Error Parameters:", error);
         });
     }
+    const qrApi = "https://api.qrserver.com/v1/create-qr-code/?size=200x200&margin=0&color=ece8e1&bgcolor=161920&data=";
+    document.getElementById("qrBento").src = qrApi + encodeURIComponent("https://markjtria.github.io/Activities/Bento/index.html");
+    document.getElementById("qrCafe").src = qrApi + encodeURIComponent("https://markjtria.github.io/Activities/cafe-menu/");
+    document.getElementById("qrLeague").src = qrApi + encodeURIComponent("https://markjtria.github.io/Activities/API/");

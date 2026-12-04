@@ -1104,10 +1104,9 @@ a.act-row:focus-visible .act-row-action {
 }
 
 .act-row-qr {
-  width: 110px;
-  height: 110px;
-  object-fit: contain;
-  background: #fff;
-  border-radius: 6px;
+  width: 100px;
+  height: 100px;
+  padding: 8px;
+  background: var(--v-surface);
   flex-shrink: 0;
 }
